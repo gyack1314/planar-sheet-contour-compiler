@@ -1,0 +1,7 @@
+param shift : mm in [0,2]
+shape base = box(0,0,12,8) keep edge bottom range [4,8]
+shape opening = box(9+shift,6,11+shift,7)
+shape tab = box(12,2,15,6)
+shape brace = box(3,0,9,2) rotate 0 about (6,1)
+layout tray = union(base,tab) difference opening
+layout reinforced = union(tray,brace)

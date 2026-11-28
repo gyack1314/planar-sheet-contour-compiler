@@ -1,0 +1,41 @@
+{
+  "trials": [
+    {
+      "id": "internal",
+      "shift": 0,
+      "target": "loose"
+    },
+    {
+      "id": "touches",
+      "shift": 1,
+      "target": "loose"
+    },
+    {
+      "id": "crosses",
+      "shift": 1.5,
+      "target": "loose"
+    },
+    {
+      "id": "unavailable",
+      "shift": 0,
+      "target": "rigid"
+    }
+  ],
+  "queries": [
+    [
+      "reinforced",
+      "keep",
+      "bottom"
+    ],
+    [
+      "tray",
+      "path",
+      12,
+      6
+    ],
+    [
+      "plate",
+      "component_count"
+    ]
+  ]
+}

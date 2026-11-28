@@ -1,0 +1,3 @@
+shape main = box(0,0,4,4)
+shape tab = box(4,4,6,6)
+layout plate = union(main,tab)
